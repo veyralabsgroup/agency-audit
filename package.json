@@ -1,0 +1,32 @@
+{
+  "name": "@veyralabs/agency-audit",
+  "version": "0.1.0",
+  "description": "Website audit and pitch proposal generator for marketing agencies. Claude Code skill.",
+  "files": [
+    "SKILL.md",
+    "references/",
+    "scripts/",
+    "templates/"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "agent-skill",
+    "marketing-agency",
+    "website-audit",
+    "seo-audit",
+    "agency-proposal",
+    "competitor-analysis",
+    "ai-agents"
+  ],
+  "author": "VeyraLabs <hello@veyralabs.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veyralabsgroup/agency-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/veyralabsgroup/agency-audit/issues"
+  },
+  "homepage": "https://github.com/veyralabsgroup/agency-audit#readme"
+}
